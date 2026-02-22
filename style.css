@@ -1,0 +1,141 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body, html {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+/* Container & Background */
+.container {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background: url('images/bg1.jpg') center/cover no-repeat;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transition: background 1s ease-in-out;
+}
+
+/* Overlay for readability */
+.overlay {
+    position: absolute;
+    top:0;
+    left:0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.4);
+    pointer-events: none;
+    transition: background 1s ease-in-out;
+}
+
+/* Project Title */
+.title {
+    position: absolute;
+    top: 30px;
+    text-align: center;
+    color: #4fc3f7;
+    z-index: 5;
+}
+.title h1 {
+    font-size: 2rem;
+    text-shadow: 0 0 10px #4fc3f7;
+}
+.title p {
+    font-size: 1rem;
+    color: #e0e0e0;
+}
+
+/* Profile Section */
+.profile-section {
+    text-align: center;
+    z-index: 5;
+    position: relative;
+}
+
+.profile-img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 3px solid #4fc3f7;
+    object-fit: cover;
+    transition: transform 0.8s ease;
+margin: 0.8s ease;
+    margin-top: 20px;
+}
+
+/* About Text */
+.about {
+    color: #ffffff;
+    max-width: 600px;
+    margin: 20px auto;
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s ease;
+}
+.about h2 {
+    color: #ffffff;
+    font-size: 1.5rem;
+}
+.about h3 {
+    color: #4fc3f7;
+    font-size: 1rem;
+    margin-bottom: 10px;
+}
+.about p {
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+/* Button */
+#showBtn {
+    margin-top: 20px;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 30px;
+    background: #ff4d5a;
+    color: #ffffff;
+    font-size: 1rem;
+    cursor: pointer;
+    box-shadow: 0 0 15px #ff4d5a;
+    transition: all 0.3s ease;
+}
+#showBtn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 25px #ff4d5a;
+}
+
+/* Social Box */
+.social-box {
+    position: absolute;
+    left: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    opacity: 0;
+    transition: all 0.8s ease;
+}
+.social-box a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1rem;
+    background: rgba(0,0,0,0.5);
+    padding: 8px 12px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px #4fc3f7;
+    transition: all 0.3s ease;
+}
+.social-box a:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 20px #4fc3f7;
+}
